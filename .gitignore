@@ -18,3 +18,5 @@ app/build/
 
 # Documentos personales
 /documents
+
+.idea/
